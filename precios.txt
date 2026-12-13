@@ -1,0 +1,3 @@
+Portátil: 750
+Ratón: 15
+Teclado: 25
