@@ -1,3 +1,4 @@
 Proyecto inicial
 Pendiente de ampliar catálogo
 Se incorpora la categoría de periféricos
+Se está desarrollando una ampliación de catálogo
