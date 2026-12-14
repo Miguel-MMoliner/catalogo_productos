@@ -1,4 +1,4 @@
 101;Portátil;Informática
 102;Ratón;Informática
 103;Teclado;Informática
-104;Monitor;Periféficos
+104;Monitor;Esto cambia en Conflicto
